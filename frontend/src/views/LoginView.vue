@@ -66,7 +66,8 @@ async function submit() {
             size="large"
             class="auth-submit"
           />
-        </form> -->
+        </form> 
+        <p class="auth-footer">Администратор: admin/admin1233</p>
         <p class="auth-footer">
           Нет аккаунта?
           <RouterLink to="/register">Зарегистрироваться</RouterLink>
